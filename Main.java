@@ -1,23 +1,12 @@
-package m2_activity1;
+package m2_activity2;
 
 public class Main {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
 
-		// Create objects
-		Book myBook = new Book();
-		myBook.title = "Java Basics";
-		myBook.showTitle();
-		
-		House myHouse = new House();
-		myHouse.address = "25F BBC";
-		myHouse.showAddress();
-		
-		Tree myTree = new Tree();
-		myTree.height = 15;
-		myTree.showHeight();
-
+		WhiteBoard wb = new WhiteBoard();
+        int total = wb.addNumbers(5, 3);
+        System.out.println("The total is: " + String.valueOf(total));
 	}
 
 }
