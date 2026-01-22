@@ -1,4 +1,4 @@
-package m4_activity7;
+package m4_activity8;
 
 @FunctionalInterface
 public interface BankTestOperation {
