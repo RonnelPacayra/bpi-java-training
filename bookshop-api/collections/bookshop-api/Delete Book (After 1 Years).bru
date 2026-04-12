@@ -1,0 +1,21 @@
+meta {
+  name: Delete Book (After 1 Years)
+  type: http
+  seq: 4
+}
+
+delete {
+  url: http://localhost:8080/api/books/1
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: admin
+  password: password
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
